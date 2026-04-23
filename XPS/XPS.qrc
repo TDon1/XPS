@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/XPS"/>
+    <qresource prefix="/">
+        <file>Resources/eraser.png</file>
+        <file>Resources/pen.png</file>
+    </qresource>
+</RCC>
